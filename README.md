@@ -1,6 +1,7 @@
-# Ex.No.5-Building-and-Training-a-CNN
-# NAME: RAKESH S
+# NAME: RAKESH.S
 # REGISTER NO: 212225080044
+# DATE:31.10.26
+# Ex.No.5-Building-and-Training-a-CNN
 ## Building and Training a CNN: Use a framework like TensorFlow or PyTorch to build and train a CNN
 ## Aim :To build and train a CNN 
 
@@ -128,6 +129,13 @@ for i in range(5):
 Thus successfully implemented and trained a CNN to recognize objects across ten distinct categories using the CIFAR 10 dataset.
 
 link : https://colab.research.google.com/drive/1r2aDz6n-Wo7m5vYMF-RQVt7sw1lfCgE_#scrollTo=olgur3nLIEuk
+
+
+
+
+
+
+
 
 
 
